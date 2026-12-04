@@ -123,22 +123,6 @@ e integración mediante MCP.
 
 [Ver repositorio →](https://github.com/oasrcode/my-ens-agent)
 
-### ⚡ OpenCode
-
-Plugins y configuraciones para el entorno de desarrollo OpenCode.
-
-`TypeScript` `Shell` `Developer Tools`
-
-[Usage Plugin](https://github.com/oasrcode/opencode-go-usage-plugin) ·
-[Configuración](https://github.com/oasrcode/opencode-config)
-
-### 🎨 Creativia
-
-Distribuciones de la aplicación Creativia, incluyendo
-ejecutables y documentación de uso.
-
-[Ver repositorio →](https://github.com/oasrcode/creativia)
-
 ### 🌐 Portfolio personal
 
 Mi espacio personal en la web, donde reúno mi experiencia,
